@@ -3,11 +3,11 @@
 </p>
 
 ---
-<div align="center">
-  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=faddednatasha&theme=dracula)]
-
-</div>
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://github-readme-streak-stats.herokuapp.com?user=faddednatasha&theme=dracula&hide_border=true" alt="GitHub Streak" />
+  </a>
+</p>
 
 ## 👋 About Me:
 
